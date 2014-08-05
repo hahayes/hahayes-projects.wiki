@@ -1,2 +1,2 @@
-
- - [Inspiring things]
+Pages
+ - [[Inspiring things]]
