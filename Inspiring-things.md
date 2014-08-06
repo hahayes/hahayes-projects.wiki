@@ -15,6 +15,7 @@ Concepts:
 
 I guess you can formalise this as "incongruence" or something.
 
-A related article:
+Related links:
 
  - [Incongruent object/context relationships in visual scenes: Where are they processed in the brain?](http://www.sciencedirect.com/science/article/pii/S0278262613001553#)
+ - http://www.likethesuitcase.com/freelance/incongruent-sum/
