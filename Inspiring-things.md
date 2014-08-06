@@ -1,1 +1,2 @@
  - String insallation thing - http://www.numen.eu/installations/string/prototype/
+ - Brain-computer interface stuff - https://www.youtube.com/watch?v=B4EO4gei4fc
