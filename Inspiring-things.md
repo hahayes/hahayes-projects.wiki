@@ -12,3 +12,9 @@ Concepts:
  - personal table near restaurant tables,
  - personal chair near standardised chairs (trains/trams/lectures/movies)
  - ???
+
+I guess you can formalise this as "incongruence" or something.
+
+A related article:
+
+ - [Incongruent object/context relationships in visual scenes: Where are they processed in the brain?](http://www.sciencedirect.com/science/article/pii/S0278262613001553#)
