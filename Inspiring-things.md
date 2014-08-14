@@ -2,6 +2,7 @@ Links:
  - String installation thing - http://www.numen.eu/installations/string/prototype/
  - Brain-computer interface stuff - https://www.youtube.com/watch?v=B4EO4gei4fc
  - Hitchbot - http://www.washingtonpost.com/blogs/innovations/wp/2014/08/07/hitchhiking-robot-has-survived-one-third-of-journey-across-canada/?tid=collaborative_1.0_strip_3
+ - https://github.com/inconvergent/tree
 
 Concepts:
 
