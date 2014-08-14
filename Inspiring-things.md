@@ -5,6 +5,13 @@ Links:
  - https://github.com/inconvergent/tree
  - http://codekinder.com/wordpress/?p=17
  - http://lauren-mccarthy.com/
+ - [Polar Disco Bear](https://www.youtube.com/watch?v=Bdn9paOvXQk&feature=youtu.be)
+
+> There comes a time in your life, when you walk away from all the drama and people who create it. You 
+> surround yourself with people who make you laugh. Forget the bad, and focus on the good. Love the people 
+> who treat you right, pray for the ones who don't. Life is too short to be anything but happy. - José N. 
+> Harris
+
 
 Concepts:
 
