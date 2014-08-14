@@ -4,6 +4,7 @@ Links:
  - Hitchbot - http://www.washingtonpost.com/blogs/innovations/wp/2014/08/07/hitchhiking-robot-has-survived-one-third-of-journey-across-canada/?tid=collaborative_1.0_strip_3
  - https://github.com/inconvergent/tree
  - http://codekinder.com/wordpress/?p=17
+ - http://lauren-mccarthy.com/
 
 Concepts:
 
