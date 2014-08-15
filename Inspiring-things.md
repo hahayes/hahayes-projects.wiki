@@ -13,6 +13,7 @@ Links:
 > Harris
 
  - https://scirate.com/arxiv/1408.3218
+ - http://lurk.org/groups/haskell-art/
 
 Concepts:
 
