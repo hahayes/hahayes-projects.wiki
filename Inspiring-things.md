@@ -14,6 +14,7 @@ Links:
 
  - https://scirate.com/arxiv/1408.3218
  - http://lurk.org/groups/haskell-art/
+ - http://www.vice.com/read/a-german-guy-wants-to-give-you-a-bunch-of-money-for-nothing | Interesting thoughts on doing what you want with a minimal income.
 
 Concepts:
 
