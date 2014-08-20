@@ -17,6 +17,7 @@ Links:
  - http://www.vice.com/read/a-german-guy-wants-to-give-you-a-bunch-of-money-for-nothing | Interesting thoughts on doing what you want with a minimal income.
  - [Satellite CCRMA](https://ccrma.stanford.edu/~eberdahl/satellite/)
  - [ChucK](http://chuck.cs.princeton.edu/)
+ - http://codegolf.stackexchange.com/questions/35827/implement-the-game-of-life-on-anything-but-a-regular-grid/36469#36469
 
 Concepts:
 
