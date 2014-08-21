@@ -18,6 +18,7 @@ Links:
  - [Satellite CCRMA](https://ccrma.stanford.edu/~eberdahl/satellite/)
  - [ChucK](http://chuck.cs.princeton.edu/)
  - http://codegolf.stackexchange.com/questions/35827/implement-the-game-of-life-on-anything-but-a-regular-grid/36469#36469
+ - https://www.ableton.com/en/blog/mendelssohn-effektorium-orchestra/
 
 Concepts:
 
