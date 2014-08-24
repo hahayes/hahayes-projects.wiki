@@ -19,6 +19,7 @@ Links:
  - [ChucK](http://chuck.cs.princeton.edu/)
  - http://codegolf.stackexchange.com/questions/35827/implement-the-game-of-life-on-anything-but-a-regular-grid/36469#36469
  - https://www.ableton.com/en/blog/mendelssohn-effektorium-orchestra/
+ - https://www.youtube.com/watch?v=F7gXLqMe5Bw
 
 Concepts:
 
