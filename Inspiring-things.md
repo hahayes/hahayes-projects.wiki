@@ -7,6 +7,7 @@ Links:
  - http://lauren-mccarthy.com/
  - [Ploar Disco Bear](https://www.youtube.com/watch?v=Bdn9paOvXQk&feature=youtu.be)
  - http://formconstantdance.org/
+ - http://0fps.net/2012/09/18/turning-8-bit-sprites-into-printable-3d-models/
  - http://imgur.com/a/DyQZL and http://www.gfycat.com/DopeyFreeArachnid
 
 > There comes a time in your life, when you walk away from all the drama and people who create it. You 
